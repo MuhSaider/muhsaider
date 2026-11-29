@@ -40,7 +40,7 @@ Saya **MuhSaider**, developer yang membangun web app, tools, dan produk digital 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhSaider&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="Statistik GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhSaider&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=issues,prs,contribs&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="Statistik GitHub" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhSaider&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=94A3B8&amp;border_color=1F2937" alt="Bahasa terbanyak" />
 
 </div>
@@ -67,8 +67,8 @@ Saya **MuhSaider**, developer yang membangun web app, tools, dan produk digital 
 <a href="https://github.com/MuhSaider/kurban-aqiqah-landing">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MuhSaider&amp;repo=kurban-aqiqah-landing&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="kurban-aqiqah-landing" />
 </a>
-<a href="https://github.com/MuhSaider/Budgettracker">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MuhSaider&amp;repo=Budgettracker&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="Budgettracker" />
+<a href="https://github.com/MuhSaider/Auto-Generate-ERD-ClassDiagram">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MuhSaider&amp;repo=Auto-Generate-ERD-ClassDiagram&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="Auto-Generate-ERD-ClassDiagram" />
 </a>
 <a href="https://github.com/MuhSaider/worker-deploy-template">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MuhSaider&amp;repo=worker-deploy-template&amp;theme=tokyonight&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=22D3EE&amp;text_color=94A3B8&amp;border_color=1F2937" alt="worker-deploy-template" />
