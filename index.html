@@ -1,33 +1,213 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>latihan website</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MuhSaider — Developer</title>
+  <meta name="description" content="MuhSaider — developer full-stack yang membangun web app, tools, dan produk digital dengan Next.js, Laravel, dan TypeScript." />
+  <meta name="theme-color" content="#06070C" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MuhSaider — Developer" />
+  <meta property="og:description" content="Membangun web app yang rapi, cepat, dan berguna. Next.js · Laravel · TypeScript." />
+  <meta property="og:url" content="https://muhsaider.github.io/muhsaider/" />
+  <meta property="og:image" content="https://muhsaider.github.io/muhsaider/assets/banner.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
-    <div class="container">
-        <div class="header">
-            <h1 class="judul">Muhammad Said Eriyanto</h1>
-            <ul>
-                <li><a href="#">home</a></li>
-                <li><a href="#">product</a></li>
-                <li><a href="#">service</a></li>
-                <li><a href="#">contact</a></li>
-            </ul>
-        </div>
-        <div class="hero"></div>
-        <div class="content">
-            <h2>Judul artikel</h2>
-            <p class="penulis">Website ini dibuat oleh <a href="#">Muhammad Said Eriyanto</a> pada tanggal 11 Desember 2024</p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia adipisci magni veritatis quia vel molestias non a eveniet excepturi placeat. Suscipit nobis voluptas optio deserunt laudantium eligendi odio assumenda nemo labore. Sit, illo! Expedita quo explicabo nobis ipsum magnam esse voluptas soluta eligendi? Iusto eum corporis quasi laboriosam excepturi natus culpa quibusdam adipisci consectetur similique ipsam accusamus quae recusandae omnis, quo reiciendis? Incidunt, eum. Modi autem quod quis perspiciatis accusamus amet aliquam, quas velit eos perferendis distinctio earum magnam fugiat iure assumenda delectus veniam explicabo dignissimos atque vitae consequuntur eligendi architecto adipisci quasi? Fuga perferendis aliquid dolores exercitationem odit maxime.</p>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam obcaecati consectetur ducimus saepe, delectus nobis veniam quam labore ad, dolore soluta officiis nemo optio consequatur quae aliquid sequi dignissimos repellendus cupiditate sunt! Similique autem optio nobis facere, soluta eaque facilis laborum ab, dicta exercitationem possimus suscipit qui obcaecati consequatur, tenetur nostrum maxime. Ipsam, quasi quas consectetur nihil officiis asperiores illo voluptatibus maiores, optio, fuga laborum ullam! Illum, ducimus? Provident maiores adipisci dolore vitae sint! Ad similique et quaerat! Perferendis aperiam, atque quisquam magnam dolorem maiores blanditiis optio molestiae repellendus ullam soluta nostrum ducimus, id a. Doloribus saepe autem nulla numquam!</p>
-        </div>
-        <div class="footer">
-            <p class="copy">copyright 2024 Muhammad Said Eriyanto</p>
-        </div>
-        <div class="whatsapp"></div>
+<body id="top">
+  <a class="skip" href="#main">Lewati ke konten</a>
+
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="MuhSaider, ke atas">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span>MuhSaider</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#proyek">Proyek</a>
+        <a class="nav-cta" href="#kontak">Hubungi</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
     </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Developer · Indonesia</p>
+        <h1>Membangun web app yang <span class="grad">rapi, cepat, dan berguna.</span></h1>
+        <p class="lead">Saya MuhSaider — developer full-stack yang fokus pada Next.js, Laravel, dan TypeScript. Dari ide, desain, sampai deploy ke server.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#proyek">Lihat proyek</a>
+          <a class="btn btn-ghost" href="mailto:sderiyanto@gmail.com">Email saya</a>
+        </div>
+        <ul class="hero-meta">
+          <li><strong>Next.js</strong> · React</li>
+          <li><strong>Laravel</strong> · PHP</li>
+          <li><strong>TypeScript</strong> · Python</li>
+        </ul>
+      </div>
+
+      <div class="hero-card reveal" aria-hidden="true">
+        <div class="window">
+          <div class="window-bar">
+            <span></span><span></span><span></span>
+            <em>muhsaider.ts</em>
+          </div>
+          <pre><code><span class="c-key">const</span> <span class="c-var">muhsaider</span> <span class="c-op">=</span> {
+  <span class="c-prop">role</span>: <span class="c-str">"Developer"</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">"Next.js"</span>, <span class="c-str">"Laravel"</span>],
+  <span class="c-prop">focus</span>: <span class="c-str">"produk digital"</span>,
+  <span class="c-prop">location</span>: <span class="c-str">"Indonesia"</span>,
+  <span class="c-prop">status</span>: <span class="c-str">"open to collaborate"</span>,
+};</code></pre>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i><span>React</span><i>✦</i><span>Laravel</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>SQLite</span><i>✦</i><span>Linux</span><i>✦</i>
+        <span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i><span>React</span><i>✦</i><span>Laravel</span><i>✦</i><span>PHP</span><i>✦</i><span>Python</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>SQLite</span><i>✦</i><span>Linux</span><i>✦</i>
+      </div>
+    </div>
+
+    <section id="tentang" class="section container">
+      <p class="kicker reveal">Tentang</p>
+      <div class="about-grid">
+        <h2 class="reveal">Developer yang suka produk jadi, bukan cuma prototipe.</h2>
+        <div class="about-body reveal">
+          <p>Saya membangun aplikasi web dari nol: merancang alur, menulis kode frontend dan backend, lalu mengurus deployment-nya. Beberapa proyek terakhir mulai dari platform undangan digital sampai tool pembuat video otomatis.</p>
+          <p>Di luar koding, saya sering mengulik server Linux, Cloudflare, dan hal-hal kecil yang bikin aplikasi terasa lebih cepat.</p>
+          <div class="facts">
+            <div><span>Lokasi</span><strong>Indonesia</strong></div>
+            <div><span>Fokus</span><strong>Full-stack web</strong></div>
+            <div><span>Stack utama</span><strong>Next.js · Laravel</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian" class="section container">
+      <p class="kicker reveal">Keahlian</p>
+      <h2 class="section-title reveal">Yang saya pakai sehari-hari.</h2>
+
+      <div class="skills">
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-dot"></span><h3>Frontend</h3></div>
+          <p>Antarmuka yang bersih, responsif, dan enak dipakai.</p>
+          <ul>
+            <li>Next.js &amp; React</li>
+            <li>TypeScript</li>
+            <li>Tailwind CSS</li>
+            <li>HTML &amp; CSS modern</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-dot"></span><h3>Backend</h3></div>
+          <p>API, basis data, dan logika bisnis yang jelas.</p>
+          <ul>
+            <li>Laravel &amp; PHP</li>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>MySQL &amp; SQLite</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-dot"></span><h3>Infrastruktur</h3></div>
+          <p>Deploy, domain, dan server yang tetap hidup.</p>
+          <ul>
+            <li>Linux VPS</li>
+            <li>Nginx</li>
+            <li>Cloudflare Tunnel</li>
+            <li>Git &amp; GitHub Actions</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyek" class="section container">
+      <p class="kicker reveal">Proyek</p>
+      <h2 class="section-title reveal">Beberapa hal yang pernah saya bangun.</h2>
+
+      <div class="projects">
+        <article class="project reveal">
+          <span class="project-num" aria-hidden="true">01</span>
+          <div class="project-top">
+            <h3>Sekar</h3>
+            <span class="badge">Private</span>
+          </div>
+          <p>Platform undangan pernikahan digital: halaman undangan, RSVP, galeri, dan panel admin. Dibangun dengan Next.js 16 dan SQLite.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>SQLite</li></ul>
+        </article>
+
+        <article class="project reveal">
+          <span class="project-num" aria-hidden="true">02</span>
+          <h3>Fake Screen Studio</h3>
+          <p>Engine untuk membuat video tutorial sintetis dari skenario JSON — preview langsung, lalu render MP4 frame-by-frame.</p>
+          <ul class="tags"><li>TypeScript</li><li>FFmpeg</li><li>Puppeteer</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/MuhSaider/fake-screen-studio" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.npmjs.com/package/fake-screen-studio" target="_blank" rel="noopener">npm <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <span class="project-num" aria-hidden="true">03</span>
+          <h3>Kurban &amp; Aqiqah Landing</h3>
+          <p>Landing page untuk layanan kurban dan aqiqah: profil layanan, galeri, dan alur pemesanan yang sederhana.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>Responsive</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/MuhSaider/kurban-aqiqah-landing" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <span class="project-num" aria-hidden="true">04</span>
+          <h3>Budgettracker</h3>
+          <p>Aplikasi pencatatan budget yang ringan dan langsung bisa dipakai tanpa instalasi.</p>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>Vercel</li></ul>
+          <div class="project-links">
+            <a href="https://budgettracker-gold.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/MuhSaider/Budgettracker" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontak" class="section container">
+      <div class="contact-card reveal">
+        <p class="kicker">Kontak</p>
+        <h2>Punya ide atau proyek yang ingin dibangun?</h2>
+        <p>Kirim email atau sapa lewat GitHub. Saya biasanya membalas dalam 1–2 hari.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:sderiyanto@gmail.com">sderiyanto@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/MuhSaider" target="_blank" rel="noopener">github.com/MuhSaider</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> MuhSaider</span>
+      <span>Dibangun dengan HTML, CSS, dan kopi.</span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
 </body>
 </html>
