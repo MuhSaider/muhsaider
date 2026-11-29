@@ -53,7 +53,7 @@ Saya **MuhSaider**, developer yang membangun web app, tools, dan produk digital 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MuhSaider&amp;bg_color=0D1117&amp;color=A78BFA&amp;line=22D3EE&amp;point=E7E9EE&amp;area=true&amp;area_color=7C3AED&amp;hide_border=true" alt="Grafik aktivitas" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MuhSaider&amp;theme=tokyonight&amp;bg_color=0D1117&amp;border_color=1F2937&amp;hide_border=true" alt="Ringkasan profil" />
 
 </div>
 
