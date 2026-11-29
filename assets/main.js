@@ -1,41 +1,23 @@
-const navToggle = document.getElementById("navToggle");
-const navLinks = document.getElementById("navLinks");
+const nav = document.getElementById("nav");
+const menuBtn = document.getElementById("menuBtn");
 
-if (navToggle && navLinks) {
-  navToggle.addEventListener("click", () => {
-    const open = navLinks.classList.toggle("open");
-    navToggle.setAttribute("aria-expanded", String(open));
-    navToggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+if (nav && menuBtn) {
+  menuBtn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+    menuBtn.textContent = open ? "Tutup" : "Menu";
   });
 
-  navLinks.querySelectorAll("a").forEach((link) => {
+  nav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      navToggle.setAttribute("aria-expanded", "false");
-      navToggle.setAttribute("aria-label", "Buka menu");
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.setAttribute("aria-label", "Buka menu");
+      menuBtn.textContent = "Menu";
     });
   });
 }
 
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
-
-const reveals = document.querySelectorAll(".reveal");
-
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-  );
-
-  reveals.forEach((el) => observer.observe(el));
-} else {
-  reveals.forEach((el) => el.classList.add("in"));
-}

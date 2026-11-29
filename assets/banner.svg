@@ -1,78 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="MuhSaider - Developer">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#070A12"/>
-      <stop offset="0.55" stop-color="#0A0F1E"/>
-      <stop offset="1" stop-color="#120B22"/>
-    </linearGradient>
-    <linearGradient id="name" x1="80" y1="96" x2="500" y2="176" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#DDD6FE"/>
-      <stop offset="0.5" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="80" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7C3AED" stop-opacity="0"/>
-      <stop offset="0.3" stop-color="#7C3AED"/>
-      <stop offset="0.7" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(230 300) rotate(-42) scale(380 300)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7C3AED" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(1140 20) rotate(134) scale(440 320)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0891B2" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0v48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <clipPath id="frame">
-      <rect width="1280" height="320" rx="20"/>
-    </clipPath>
-  </defs>
+  <rect width="1280" height="320" fill="#F4F1E8"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" fill="none" stroke="#D5D0C2"/>
 
-  <g clip-path="url(#frame)">
-    <rect width="1280" height="320" fill="url(#bg)"/>
-    <rect width="1280" height="320" fill="url(#grid)"/>
-    <rect width="1280" height="320" fill="url(#glowA)"/>
-    <rect width="1280" height="320" fill="url(#glowB)"/>
+  <!-- top meta -->
+  <rect x="64" y="47" width="8" height="8" fill="#D6401F"/>
+  <text x="84" y="56" font-family="JetBrains Mono, Consolas, monospace" font-size="11" letter-spacing="2" fill="#6E6A60">PORTFOLIO / 2026</text>
+  <text x="1216" y="56" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="11" letter-spacing="2" fill="#6E6A60">BASED IN INDONESIA</text>
+  <line x1="64" y1="76" x2="1216" y2="76" stroke="#D5D0C2"/>
 
-    <!-- status pill -->
-    <rect x="80" y="60" width="196" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.1"/>
-    <circle cx="98" cy="75" r="4" fill="#34D399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="112" y="79.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2" fill="#94A3B8">DEVELOPER · INDONESIA</text>
+  <!-- identity -->
+  <text x="58" y="200" font-family="Georgia, 'Times New Roman', serif" font-size="104" letter-spacing="-2" fill="#14130F">MuhSaider<tspan fill="#D6401F">.</tspan></text>
+  <text x="64" y="238" font-family="Inter Tight, Segoe UI, Arial, sans-serif" font-size="19" fill="#6E6A60">Developer — Next.js, Laravel, TypeScript.</text>
+  <text x="64" y="264" font-family="Inter Tight, Segoe UI, Arial, sans-serif" font-size="14" fill="#8A8578">Membangun web app dan produk digital yang rapi, cepat, dan berguna.</text>
 
-    <!-- identity -->
-    <text x="78" y="160" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="url(#name)">MuhSaider</text>
-    <text x="80" y="198" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#A5B4FC">Next.js · Laravel · TypeScript</text>
-    <text x="80" y="230" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" fill="#94A3B8">Membangun web app dan produk digital yang rapi, cepat, dan berguna.</text>
+  <!-- spec -->
+  <g>
+    <rect x="820" y="88" width="396" height="30" fill="#14130F"/>
+    <text x="836" y="107" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#F4F1E8">PROFIL / MUHSAIDER</text>
+    <text x="1200" y="107" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#F4F1E8">001</text>
 
-    <!-- terminal -->
-    <g>
-      <rect x="760" y="64" width="440" height="192" rx="14" fill="#0A0E1A" stroke="#FFFFFF" stroke-opacity="0.09"/>
-      <path d="M760 106h440" stroke="#FFFFFF" stroke-opacity="0.07"/>
-      <circle cx="786" cy="85" r="4.5" fill="#F87171"/>
-      <circle cx="804" cy="85" r="4.5" fill="#FBBF24"/>
-      <circle cx="822" cy="85" r="4.5" fill="#34D399"/>
-      <text x="1020" y="89" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#475569" text-anchor="end">zsh</text>
+    <rect x="820" y="118" width="396" height="138" fill="none" stroke="#B9B3A3"/>
 
-      <text x="786" y="130" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#64748B">$ whoami</text>
-      <text x="786" y="150" font-family="JetBrains Mono, Consolas, monospace" font-size="14" font-weight="700" fill="#E2E8F0">muhsaider</text>
+    <text x="836" y="145" font-family="JetBrains Mono, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8A8578">ROLE</text>
+    <text x="916" y="145" font-family="Inter Tight, Segoe UI, Arial, sans-serif" font-size="14" fill="#14130F">Developer</text>
 
-      <text x="786" y="176" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#64748B">$ stack</text>
-      <text x="786" y="196" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#A5B4FC">next.js · laravel · typescript</text>
+    <line x1="836" y1="164" x2="1200" y2="164" stroke="#D5D0C2"/>
 
-      <text x="786" y="222" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#64748B">$ focus</text>
-      <text x="786" y="242" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#67E8F9">produk digital</text>
-      <rect x="906" y="231" width="8" height="15" fill="#67E8F9">
-        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4;0.5;0.9;1" dur="1.2s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+    <text x="836" y="191" font-family="JetBrains Mono, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8A8578">FOKUS</text>
+    <text x="916" y="191" font-family="Inter Tight, Segoe UI, Arial, sans-serif" font-size="14" fill="#14130F">Produk digital</text>
 
-    <!-- accent line -->
-    <rect x="80" y="296" width="1120" height="1.5" fill="url(#edge)"/>
+    <line x1="836" y1="210" x2="1200" y2="210" stroke="#D5D0C2"/>
+
+    <text x="836" y="237" font-family="JetBrains Mono, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8A8578">STATUS</text>
+    <circle cx="919" cy="233" r="3" fill="#D6401F"/>
+    <text x="930" y="237" font-family="Inter Tight, Segoe UI, Arial, sans-serif" font-size="14" fill="#14130F">Terbuka untuk kolaborasi</text>
   </g>
+
+  <!-- footer -->
+  <line x1="64" y1="284" x2="1216" y2="284" stroke="#D5D0C2"/>
+  <text x="64" y="305" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#6E6A60">github.com/MuhSaider</text>
+  <text x="1216" y="305" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#6E6A60">01 — PORTFOLIO</text>
 </svg>
